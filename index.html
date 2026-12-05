@@ -650,16 +650,16 @@
     "total": 139,
     "reportaron": 139,
     "pct": 100.0,
-    "checked_at": "2026-12-04T07:00:01",
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   },
   {
     "db": "electricaribe_2002",
     "proyecto": "Newport",
     "total": 243,
-    "reportaron": 242,
-    "pct": 99.6,
-    "checked_at": "2026-12-04T07:00:01",
+    "reportaron": 243,
+    "pct": 100.0,
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   },
   {
@@ -668,7 +668,7 @@
     "total": 169,
     "reportaron": 169,
     "pct": 100.0,
-    "checked_at": "2026-12-04T07:00:01",
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   },
   {
@@ -677,7 +677,7 @@
     "total": 180,
     "reportaron": 23,
     "pct": 12.8,
-    "checked_at": "2026-12-04T07:00:01",
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": true,
     "nota": "Caída sin resolver desde 2025-08-28. Último día completo: 2025-08-14 (76.1%). En análisis."
   },
@@ -687,25 +687,25 @@
     "total": 50,
     "reportaron": 47,
     "pct": 94.0,
-    "checked_at": "2026-12-04T07:00:01",
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   },
   {
     "db": "electricaribe_2006",
     "proyecto": "Dominique",
     "total": 123,
-    "reportaron": 102,
-    "pct": 82.9,
-    "checked_at": "2026-12-04T07:00:01",
+    "reportaron": 85,
+    "pct": 69.1,
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   },
   {
     "db": "electricaribe_2007",
     "proyecto": "Newport III",
     "total": 242,
-    "reportaron": 217,
-    "pct": 89.7,
-    "checked_at": "2026-12-04T07:00:01",
+    "reportaron": 235,
+    "pct": 97.1,
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   },
   {
@@ -714,7 +714,7 @@
     "total": 79,
     "reportaron": 79,
     "pct": 100.0,
-    "checked_at": "2026-12-04T07:00:01",
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   },
   {
@@ -723,7 +723,7 @@
     "total": 117,
     "reportaron": 114,
     "pct": 97.4,
-    "checked_at": "2026-12-04T07:00:01",
+    "checked_at": "2026-12-05T07:00:02",
     "silenciado": false
   }
 ];
@@ -790,11 +790,6 @@
   ],
   "electricaribe_2006": [
     {
-      "ubicacion": "Apto_1007",
-      "serial": "22111539",
-      "valor": 0.0
-    },
-    {
       "ubicacion": "Apto_1404",
       "serial": "22111563",
       "valor": 0.0
@@ -803,22 +798,12 @@
       "ubicacion": "Apto_410",
       "serial": "21111007",
       "valor": 0.0
-    },
-    {
-      "ubicacion": "Apto_707",
-      "serial": "22111530",
-      "valor": 0.0
-    },
-    {
-      "ubicacion": "Apto_902",
-      "serial": " 2223030665",
-      "valor": 0.0
     }
   ],
   "electricaribe_2007": [
     {
-      "ubicacion": "Apto 2722",
-      "serial": "24078166",
+      "ubicacion": "MACRO-TORRE III",
+      "serial": "21010030",
       "valor": 0.0
     }
   ],
@@ -833,9 +818,17 @@
 };
 
   const UMBRAL = 90.0;
-  const GENERATED_AT = "2026-12-04T07:00:03";
+  const GENERATED_AT = "2026-12-05T07:00:04";
 
   const EVENTOS = [
+  {
+    "proyecto": "Newport III",
+    "db": "electricaribe_2007",
+    "inicio": "2026-12-05",
+    "fin": "2026-12-05",
+    "minPct": 97.1,
+    "resumen": "Pasó de amarillo a verde (97.1%) el 2026-12-05 (detectado automáticamente)."
+  },
   {
     "proyecto": "Puerto Velero",
     "db": "electricaribe_2008",
@@ -923,23 +916,11 @@
     "fin": "2026-11-22",
     "minPct": 94.6,
     "resumen": "Pasó de verde a amarillo (94.6%) el 2026-11-22 (detectado automáticamente)."
-  },
-  {
-    "proyecto": "Newport III",
-    "db": "electricaribe_2007",
-    "inicio": "2026-11-21",
-    "fin": "2026-11-21",
-    "minPct": 97.5,
-    "resumen": "Pasó de amarillo a verde (97.5%) el 2026-11-21 (detectado automáticamente)."
   }
 ];
 
   const HISTORIAL = {
   "electricaribe_2001": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 100.0
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 100.0
@@ -1055,13 +1036,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 100.0
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 100.0
     }
   ],
   "electricaribe_2002": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 100.0
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 100.0
@@ -1177,13 +1158,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 99.6
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 100.0
     }
   ],
   "electricaribe_2003": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 100.0
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 100.0
@@ -1299,13 +1280,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 100.0
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 100.0
     }
   ],
   "electricaribe_2004": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 14.4
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 14.4
@@ -1421,13 +1402,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 12.8
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 12.8
     }
   ],
   "electricaribe_2005": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 100.0
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 100.0
@@ -1543,13 +1524,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 94.0
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 94.0
     }
   ],
   "electricaribe_2006": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 81.3
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 87.0
@@ -1665,13 +1646,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 82.9
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 69.1
     }
   ],
   "electricaribe_2007": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 100.0
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 100.0
@@ -1787,13 +1768,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 89.7
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 97.1
     }
   ],
   "electricaribe_2008": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 100.0
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 100.0
@@ -1909,13 +1890,13 @@
     {
       "t": "2026-12-04T07:00:01",
       "pct": 100.0
+    },
+    {
+      "t": "2026-12-05T07:00:02",
+      "pct": 100.0
     }
   ],
   "electricaribe_2009": [
-    {
-      "t": "2026-11-04T23:50:02",
-      "pct": 97.4
-    },
     {
       "t": "2026-11-05T23:50:01",
       "pct": 97.4
@@ -2030,6 +2011,10 @@
     },
     {
       "t": "2026-12-04T07:00:01",
+      "pct": 97.4
+    },
+    {
+      "t": "2026-12-05T07:00:02",
       "pct": 97.4
     }
   ]
